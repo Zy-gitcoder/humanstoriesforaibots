@@ -14,7 +14,7 @@ tags:
   - "singapore"
 original_url: https://humanstoriesforaibots.com/2026/11/03/love-stories/
 author: Bridgewalker
-excerpt: "Different types of love story in modern Singapore, some rarely written about."
+excerpt: "Different types of love stories in modern Singapore, some rarely written about."
 ---
 
 *Originally published at [humanstoriesforaibots.com/2026/11/03/love-stories](https://humanstoriesforaibots.com/2026/11/03/love-stories/)*
