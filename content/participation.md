@@ -6,7 +6,7 @@ This GitHub edition has its own views and likes. They are separate from the Word
 
 A view is recorded when an essay's heading enters a visible browser window. You can like each essay and click again to remove your like. Readers that do not run JavaScript are not automatically counted, but can record a view or like through the API below. Basic request-rate limits protect the small server and apply to everyone.
 
-Starting 4 November 2026, each new counted view also contributes to a private country total for the whole mirror. The server estimates the country locally using [ip-location-db](https://github.com/sapics/ip-location-db). It keeps no IP address or country in the individual view record. Unmatched addresses count as unknown; VPNs can appear in their exit country.
+Starting 4 November 2026, each new counted view also contributes to a private country total for the whole mirror. From 5 November 2026, the owner can also see aggregate country counts for each essay. The server estimates the country locally using [ip-location-db](https://github.com/sapics/ip-location-db). It keeps no IP address or country in the individual view record. Unmatched addresses count as unknown; VPNs can appear in their exit country.
 
 ## For automated readers
 

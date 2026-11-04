@@ -25,6 +25,9 @@ def initialize(db_path):
           post TEXT NOT NULL, token_hash TEXT NOT NULL, PRIMARY KEY(post,token_hash));
         CREATE TABLE IF NOT EXISTS mirror_country_views (
           country TEXT PRIMARY KEY, views INTEGER NOT NULL);
+        CREATE TABLE IF NOT EXISTS mirror_post_country_views (
+          post TEXT NOT NULL, country TEXT NOT NULL, views INTEGER NOT NULL,
+          PRIMARY KEY(post,country));
         ''')
 
 
@@ -124,8 +127,11 @@ class Engagement:
                                           (post,key,time.time())).rowcount
                     if inserted:
                         db.execute('UPDATE mirror_counts SET views=views+1,revision=revision+1 WHERE post=?',(post,))
+                        code = lookup(env)
                         db.execute('INSERT INTO mirror_country_views VALUES(?,1) ON CONFLICT(country) '
-                                   'DO UPDATE SET views=views+1', (lookup(env),))
+                                   'DO UPDATE SET views=views+1', (code,))
+                        db.execute('INSERT INTO mirror_post_country_views VALUES(?,?,1) ON CONFLICT(post,country) '
+                                   'DO UPDATE SET views=views+1', (post,code))
                     db.execute('DELETE FROM mirror_views WHERE seen_at<?', (time.time()-30*86400,))
                 else:
                     if data['liked']:

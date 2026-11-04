@@ -63,6 +63,22 @@ class EngagementTests(unittest.TestCase):
             self.assertEqual([r[1] for r in db.execute('PRAGMA table_info(mirror_country_views)')], ['country','views'])
             self.assertNotIn('SG',json.dumps(public_counts(db)))
 
+    def test_country_by_post_deduplicates_and_leaves_old_counts_unassigned(self):
+        with sqlite3.connect(self.db) as db:
+            db.execute("INSERT INTO mirror_counts(post,views) VALUES('essay',5)")
+            db.execute("INSERT INTO mirror_country_views VALUES('GB',2)")
+        with patch('engagement.lookup', side_effect=['SG','US','ZZ']) as lookup:
+            for post,token in [('essay',self.token),('essay',self.token),('other',self.token),('essay','b'*64)]:
+                self.send('view',post=post,token=token)
+            self.send('like',post='other',token=self.token,liked=True)
+            self.assertEqual(lookup.call_count,3)
+        with sqlite3.connect(self.db) as db:
+            self.assertEqual(sorted(db.execute('SELECT * FROM mirror_post_country_views')),
+                             [('essay','SG',1),('essay','ZZ',1),('other','US',1)])
+            self.assertEqual(dict(db.execute('SELECT * FROM mirror_country_views')),dict(GB=2,SG=1,US=1,ZZ=1))
+            self.assertEqual(public_counts(db)['essay']['views'],7)
+            self.assertNotIn('SG',json.dumps(public_counts(db)))
+
     def test_offline_country_lookup_and_proxy_boundary(self):
         path = Path(self.temp.name)/'geo.sqlite3'
         with sqlite3.connect(path) as db:

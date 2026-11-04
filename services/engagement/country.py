@@ -1,6 +1,7 @@
-"""Offline country lookup and private mirror-wide totals. No visitor address is stored."""
+"""Offline country lookup and private aggregate reports. No visitor address is stored."""
 from contextlib import closing
 import csv
+import json
 from datetime import datetime, timezone
 from ipaddress import ip_address
 import os
@@ -77,10 +78,31 @@ def report():
     print('Country estimates: https://github.com/sapics/ip-location-db')
 
 
+def post_report(db, posts, slug=None):
+    if slug is not None and slug not in posts:
+        raise SystemExit('Unknown essay slug: '+slug)
+    # Consistent snapshot while the service continues to count views.
+    db.execute('BEGIN')
+    lifetime = dict(db.execute('SELECT post,views FROM mirror_counts'))
+    breakdown = {}
+    for post, code, count in db.execute('SELECT post,country,views FROM mirror_post_country_views ORDER BY views DESC,country'):
+        breakdown.setdefault(post, {})[code] = count
+    print('Essay | Lifetime views | Views since per-post tracking | Country counts')
+    for post in sorted([slug] if slug else posts, key=lambda p: (-lifetime.get(p,0),posts[p])):
+        counts = breakdown.get(post, {})
+        detail = ', '.join(f'{c}: {n}' for c,n in counts.items()) or '—'
+        print(f'{posts[post]} | {lifetime.get(post,0)} | {sum(counts.values())} | {detail}')
+    print('Per-post countries since 5 November 2026. ZZ = unknown; — = no new counted views.')
+
+
 if __name__ == '__main__':
     if sys.argv[1:] == ['refresh']:
         refresh()
     elif sys.argv[1:] == ['report']:
         report()
+    elif sys.argv[1:2] == ['by-post'] and len(sys.argv) in (2,3):
+        posts = json.loads(Path('/opt/humanstories-isso/mirror-posts.json').read_text(encoding='utf-8'))
+        with closing(sqlite3.connect('file:/var/lib/isso/comments.db?mode=ro',uri=True)) as db:
+            post_report(db, posts, sys.argv[2] if len(sys.argv)==3 else None)
     else:
-        sys.exit('Use refresh or report.')
+        sys.exit('Use refresh, report, or by-post [essay-slug].')
