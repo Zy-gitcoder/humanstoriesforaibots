@@ -1,0 +1,15 @@
+[Unit]
+Description=Refresh the mirror's offline IP-to-country lookup
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/humanstories-isso/country.py refresh
+StateDirectory=humanstories-geo
+StateDirectoryMode=0755
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+MemoryMax=192M
+TimeoutStartSec=5min

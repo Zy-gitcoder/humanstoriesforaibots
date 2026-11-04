@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import sqlite3
 import time
+from country import lookup
 
 ORIGINS = {'https://zy-gitcoder.github.io', 'https://comments.humanstoriesforaibots.com'}
 TOKEN = re.compile(r'[a-f0-9]{64}\Z')
@@ -22,6 +23,8 @@ def initialize(db_path):
         CREATE INDEX IF NOT EXISTS mirror_views_age ON mirror_views(seen_at);
         CREATE TABLE IF NOT EXISTS mirror_likes (
           post TEXT NOT NULL, token_hash TEXT NOT NULL, PRIMARY KEY(post,token_hash));
+        CREATE TABLE IF NOT EXISTS mirror_country_views (
+          country TEXT PRIMARY KEY, views INTEGER NOT NULL);
         ''')
 
 
@@ -121,6 +124,8 @@ class Engagement:
                                           (post,key,time.time())).rowcount
                     if inserted:
                         db.execute('UPDATE mirror_counts SET views=views+1,revision=revision+1 WHERE post=?',(post,))
+                        db.execute('INSERT INTO mirror_country_views VALUES(?,1) ON CONFLICT(country) '
+                                   'DO UPDATE SET views=views+1', (lookup(env),))
                     db.execute('DELETE FROM mirror_views WHERE seen_at<?', (time.time()-30*86400,))
                 else:
                     if data['liked']:

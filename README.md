@@ -103,6 +103,8 @@ The API is hosted on the existing DigitalOcean comment Droplet, under `https://c
 
 The server accepts an explicit essay-slug allowlist. After adding or changing an essay slug, regenerate `mirror-posts.json` with `D:\Models\Blog\isso-pilot\build-mirror-posts.py`, upload it to `/opt/humanstories-isso/`, and restart `humanstories-isso`. Existing slugs are the stable counter identities; changing one starts a separate count.
 
+Country estimates for newly counted views are private mirror-wide totals. Run `python3 /opt/humanstories-isso/country.py report` over SSH for country codes and counts (ZZ = unknown). The local lookup uses the [ip-location-db user-country dataset](https://github.com/sapics/ip-location-db). Install `country.py` beside the engagement module and install the supplied `country-refresh.service` and `country-refresh.timer` in systemd. Start the service once to install the database; enable the monthly timer for updates. Failed updates leave the last good database in place. Only the private SQLite backups include the country totals; there is no public country endpoint.
+
 ## Independent discussions
 
 Each individual essay page has a live Isso discussion beneath its text; the long homepage links to it. Discussion IDs are `/github-mirror/SLUG/`, independent of both WordPress and `/pilot/`. All 41 current essays are enabled. Names are optional, email/notifications are disabled, and no account or CAPTCHA is required. Comments are limited to 3–2,000 Unicode code points, names to 64, and request bodies to 32 KiB. Corrections belong in replies: editing is blocked in the interface, API gateway and database. The owner can remove content via SSH. Isso's author-deletion cookie can permit deletion for 15 minutes when the browser allows it.

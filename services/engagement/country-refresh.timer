@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh the offline country database monthly
+
+[Timer]
+OnCalendar=*-*-05 04:15:00 UTC
+Persistent=true
+RandomizedDelaySec=10min
+
+[Install]
+WantedBy=timers.target

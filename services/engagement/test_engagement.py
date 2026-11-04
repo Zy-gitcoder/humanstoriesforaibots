@@ -5,6 +5,9 @@ from pathlib import Path
 import sqlite3
 import tempfile
 import unittest
+from unittest.mock import patch
+from ipaddress import ip_address
+import country
 from werkzeug.test import Client
 from werkzeug.wrappers import Response
 from engagement import Engagement, public_counts
@@ -48,6 +51,33 @@ class EngagementTests(unittest.TestCase):
             self.assertEqual(set(executor.map(submit,range(30))),{(200,200)})
         counts = self.client.get('/engagement/stats').json['posts']['essay']
         self.assertEqual(counts,{'views':1,'likes':1,'revision':2})
+
+    def test_country_is_private_and_only_new_views_count(self):
+        with patch('engagement.lookup', return_value='SG') as lookup:
+            for _ in range(3):
+                self.send('view', post='essay', token=self.token)
+            self.send('like',post='essay',token=self.token,liked=True)
+            self.assertEqual(lookup.call_count,1)
+        with sqlite3.connect(self.db) as db:
+            self.assertEqual(db.execute('SELECT * FROM mirror_country_views').fetchall(), [('SG',1)])
+            self.assertEqual([r[1] for r in db.execute('PRAGMA table_info(mirror_country_views)')], ['country','views'])
+            self.assertNotIn('SG',json.dumps(public_counts(db)))
+
+    def test_offline_country_lookup_and_proxy_boundary(self):
+        path = Path(self.temp.name)/'geo.sqlite3'
+        with sqlite3.connect(path) as db:
+            db.execute('CREATE TABLE ranges(family, lo, hi, country)')
+            for ip in ('8.8.8.8','2606:4700:4700::1111'):
+                addr=ip_address(ip)
+                db.execute('INSERT INTO ranges VALUES(?,?,?,?)',(addr.version,addr.packed,addr.packed,'SG'))
+        def check(ip, peer='127.0.0.1', file=path):
+            return country.lookup({'REMOTE_ADDR':peer,'HTTP_X_FORWARDED_FOR':ip,'HTTP_X_COUNTRY':'US'},file)
+        for ip in ('8.8.8.8','::ffff:8.8.8.8','2606:4700:4700::1111'):
+            self.assertEqual(check(ip),'SG')
+        for ip in ('8.8.8.9','127.0.0.1','8.8.8.8, 1.1.1.1','invalid'):
+            self.assertEqual(check(ip),'ZZ')
+        self.assertEqual(check('8.8.8.8','9.9.9.9'),'ZZ')
+        self.assertEqual(check('8.8.8.8',file=path.with_suffix('.missing')),'ZZ')
 
     def test_validation_origin_and_existing_isso(self):
         self.assertEqual(self.client.get('/config').data,b'isso passthrough')
