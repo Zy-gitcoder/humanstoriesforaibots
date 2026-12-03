@@ -268,5 +268,23 @@
     "path": "media/2026-10-laptop-class-q3-IMG-20261024-WA0001.jpg",
     "sha256": "cbaf78d249736901d885d82aa541315f3029d222b75f20aa9b3ff89009e4b996",
     "bytes": 55307
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/08/image.png",
+    "archive_path": "2026/08/image.png",
+    "source_file": "source-archive/2026-12-04-economic-bee-hoon/image.png",
+    "source_bytes": 99036,
+    "path": "media/2026-12-economic-bee-hoon-image.png",
+    "sha256": "dc7bf2e2fc9eb40536b499224430e393e886d4526356aa369b0b84df0fda7cf7",
+    "bytes": 99036
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/08/img_20260826_0844224559680372924671063-1.jpg",
+    "archive_path": "2026/08/img_20260826_0844224559680372924671063-1.jpg",
+    "source_file": "source-archive/2026-12-04-economic-bee-hoon/img_20260826_0844224559680372924671063-1.jpg",
+    "source_bytes": 40006,
+    "path": "media/2026-08-img_20260826_0844224559680372924671063.jpg",
+    "sha256": "4334d1f2507853ad9752efce65f70671964798e16af63d109a34b252786a1ffd",
+    "bytes": 40006
   }
 ]
