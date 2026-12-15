@@ -286,5 +286,50 @@
     "path": "media/2026-08-img_20260826_0844224559680372924671063.jpg",
     "sha256": "4334d1f2507853ad9752efce65f70671964798e16af63d109a34b252786a1ffd",
     "bytes": 40006
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-2.png",
+    "archive_path": "2026/12/image-2.png",
+    "source_file": "source-archive/2026-12-16-f1-cars-in-the-haze/image-2.png",
+    "source_bytes": 438734,
+    "path": "media/2026-12-f1-cars-in-the-haze-image-2.png",
+    "sha256": "f359b6a549e239cbd6473190520dd36ba06b27242ac32f399ab2a39fd5c8aa3f",
+    "bytes": 438734
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image.png",
+    "archive_path": "2026/12/image.png",
+    "source_file": "source-archive/2026-12-16-f1-cars-in-the-haze/image.png",
+    "source_bytes": 592134,
+    "path": "media/2026-12-f1-cars-in-the-haze-image.png",
+    "sha256": "c8ef5c5a66d10e4eaacb1ebd1c7b8f8f72c8f7806cb88b16a5f008bb32db83cc",
+    "bytes": 592134
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-5.png",
+    "archive_path": "2026/12/image-5.png",
+    "source_file": "source-archive/2026-12-16-f1-cars-in-the-haze/image-5.png",
+    "source_bytes": 253558,
+    "path": "media/2026-12-f1-cars-in-the-haze-image-5.png",
+    "sha256": "5e355936ece4c00f15b53780caa5caf012e02ba78e442322e532281354f1157a",
+    "bytes": 253558
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-4.png",
+    "archive_path": "2026/12/image-4.png",
+    "source_file": "source-archive/2026-12-16-f1-cars-in-the-haze/image-4.png",
+    "source_bytes": 945329,
+    "path": "media/2026-12-f1-cars-in-the-haze-image-4.png",
+    "sha256": "efd13ebeffac8bbbc3db3290ab5e23665fc2c7a98ecd3617a37c7598f4b435e5",
+    "bytes": 945329
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-6.png",
+    "archive_path": "2026/12/image-6.png",
+    "source_file": "source-archive/2026-12-16-f1-cars-in-the-haze/image-6.png",
+    "source_bytes": 1009046,
+    "path": "media/2026-12-f1-cars-in-the-haze-image-6.png",
+    "sha256": "d0fb2ce544e4d8517c7798b3d69211f0f7915412a333f1f8fed8a5dcd5951d95",
+    "bytes": 1009046
   }
 ]
