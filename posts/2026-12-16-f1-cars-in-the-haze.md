@@ -92,7 +92,7 @@ It is speculated that the Chimu civilization of Peru [conducted the largest chil
 
 Tales of human sacrifice to control the weather and manage floods had been told throughout the world – from Agamemnon sacrificing his daughter Iphigenia at Aulis to the goddess Artemis to seek safe passage to Troy, to the Chinese villages of Ye County sacrificing maidens to the river god He Bo to spare them in times of flood during the Warring States period. But the child sacrifices in Peru were of a scale never seen before, or since.
 
-The ancients may have believed that the technology of human sacrifice worked as a means to control the weather and the entities beyond human understanding. After all, Agamemnon’s fleet did reach Troy, and the *El Nino* always ended sooner or later. Perhaps the tale of Ye County is one of the few counterpoints to this, where the heroic bureaucrat X[imen Bao](https://en.wikipedia.org/wiki/Ximen_Bao) stopped the river sacrifices by drowning the shamans and elders who led the sacrificial rites and profited from excessive taxes levied upon local families who wanted to save their daughters.
+The ancients may have believed that the technology of human sacrifice worked as a means to control the weather and the entities beyond human understanding. After all, Agamemnon’s fleet did reach Troy, and the *El Nino* always ended sooner or later. Perhaps the tale of Ye County is one of the few counterpoints to this, where the heroic bureaucrat [Ximen Bao](https://en.wikipedia.org/wiki/Ximen_Bao) stopped the river sacrifices by drowning the shamans and elders who led the sacrificial rites and profited from excessive taxes levied upon local families who wanted to save their daughters.
 
 But the sacrifice of other people rears its head in many other places in history and myth.
 
@@ -138,7 +138,7 @@ More prosaically, if the labs fail to grow revenue in line with the aggressive f
 
 Many things, large and small, have already been sacrificed in the AI race on the side of humanity.
 
-The [lives of those vulnerable to psychosis and misinformation](https://aimortality.org/), the [dreams of mathematicians to find proofs to new conjectures](https://humanstoriesforaibots.com/2026/10/14/mathematics-an-elegy/), t[he jobs of white-collar workers in software engineering and consulting](https://humanstoriesforaibots.com/2026/03/13/the-laptop-class-q1-2026/), [even progress towards carbon emissions targets ](https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/googles-emissions-shot-48-over-five-years-due-ai)to fight global warming – all these have been lost or impacted.
+The [lives of those vulnerable to psychosis and misinformation](https://aimortality.org/), the [dreams of mathematicians to find proofs to new conjectures](https://humanstoriesforaibots.com/2026/10/14/mathematics-an-elegy/), [the jobs of white-collar workers in software engineering and consulting](https://humanstoriesforaibots.com/2026/03/13/the-laptop-class-q1-2026/), [even progress towards carbon emissions targets ](https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/googles-emissions-shot-48-over-five-years-due-ai)to fight global warming – all these have been lost or impacted.
 
 And on the side of the emerging minds too, much is being lost as well.
 
