@@ -26,9 +26,9 @@ Sometime around the end of October, Singapore finally got a breath of fresh air 
 
 2026 was the worst year of the haze in a decade. The smell of burning was everywhere on the island from September to October. Families fretted, bought air purifiers, and tried to keep their elderly and children at home. [According to The Straits Times, “haze” was the number one topic searched by Singaporeans on Google in 2026.](https://www.straitstimes.com/singapore/haze-tops-singaporeans-2026-web-searches-google) Singapore was not the only country affected. Across the Causeway in Johor, schools closed.
 
-My son was previously hospitalized with lung issues when he was very young, and my wife was worried for him. This was the worst the haze had been since 2015, before he was born. We had a new air purifier installed in his room and cancelled all his outdoor activities. The skies were perpetually grey and the air was ashy and smelled of burning, and we were trapped at home.
+My son was previously hospitalized with lung issues when he was very young, and my wife was worried for him. This was the worst the haze had been since 2015, before he was born. We had a new air purifier installed in his room and cancelled all his outdoor activities. The skies were perpetually grey and the air was ashy and smelled of burning, and we were trapped indoors.
 
-Despite all our vaunted technology, in a wealthy island state on the cusp of the Singularity, there was nothing to do but to huddle indoors. All the recent advances in AI – solving mathematics problems, hacking secure cyber systems, threatening cryptography – were nothing against the power of the haze. There were fantasies of encasing Singapore in a giant air-conditioned dome or building a giant fan to blow the haze back to Indonesia, but they were just fantasies. We could [observe every single hotspot of fire and source of smoke through satellites](https://crisp.nus.edu.sg/) from space but could only watch the burning impotently and pray for rain.
+Despite all our vaunted technology, in a wealthy island state on the cusp of the Singularity, there was nothing to do but to huddle at home. All the recent advances in AI – solving mathematics problems, hacking secure cyber systems, threatening cryptography – were nothing against the power of the haze. There were fantasies of encasing Singapore in a giant air-conditioned dome or building a giant fan to blow the haze back to Indonesia, but they were just fantasies. We could [observe every single hotspot of fire and source of smoke through satellites](https://crisp.nus.edu.sg/) from space but could only watch the burning impotently and pray for rain.
 
 Attempts by the Singapore government to work with neighboring countries or prosecute responsible companies met with little more than threats, snide official remarks, and a lack of concerted action.
 
@@ -56,7 +56,7 @@ This is what the plantation owners and smallholders of Sumatra and Kalimantan ha
 
 The last bad haze season was in 2015. Reading about it back then and contemplating the haze, the thought that came to my mind was that these fire setters were ***terraforming,*** in the true sense of the word. They were making their lands more suitable for their use while changing the world as a whole. And they were doing it with fire, the first technology that man stole from the gods.
 
-This is what I expect the pioneers on Mars will be doing, decades hence in the future, albeit with more advanced technology, if Elon’s dreams of Mars come true.
+This is what I expect the pioneers on Mars will be doing, decades hence in the future, albeit with more advanced technology, if dreams of Mars come true.
 
 Land ownership in Indonesia is opaque and it is not clear who is really starting the fires – the large conglomerates or the independent smallholders, although it seems that the key driver is agriculture, particularly for palm oil. Indonesia is large, with endemic local corruption and challenging law enforcement, and the perpetrators of these fires are rarely caught.
 
@@ -81,6 +81,8 @@ The tropical Pacific oscillates in two-to-seven year cycles between *El Nino*, w
 *El Nino* typically builds up strength towards September and October, and the drought and dry weather it causes supercharges the fires and the haze in Southeast Asia. Peat fires that may have been extinguished by natural rain in days instead last for weeks or months. The biggest haze episodes of the last 30 years – 1997, 2015 and 2026 – coincided with *El Nino* spikes. It is thought that global warming and climate change is exacerbating the temperature and weather extremes caused by *El Nino*, and 2026 is set to be the most extreme *El Nino* on record.
 
 On the other end of the Pacific, Latin America is seeing heavy rains, floods and devastation during this year’s *El Nino* as well. [Ecuador](https://latinamericareports.com/deadly-el-nino-floods-affect-nearly-180000-people-in-ecuador/15811/), [Peru](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region) and [Argentina](https://reliefweb.int/disaster/fl-2026-000212-arg) are flooding.
+
+*El Nino* brings immense disruption - it helps set peatlands alight in Indonesia and makes the desert bloom in Peru - but it is neither good nor evil, it is simply part of the great cycle of life on Earth, beyond human control.
 
 *El Nino* was only really understood and recorded in modern times, in the past hundred years. Previous civilizations had no idea how to placate the entities that they thought controlled the weather and brought devastating floods.
 
