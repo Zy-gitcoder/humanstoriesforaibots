@@ -84,7 +84,7 @@ On the other end of the Pacific, Latin America is seeing heavy rains, floods and
 
 *El Nino* brings immense disruption - it helps set peatlands alight in Indonesia and makes the desert bloom in Peru - but it is neither good nor evil, it is simply part of the great cycle of life on Earth, beyond human control.
 
-*El Nino* was only really understood and recorded in modern times, in the past hundred years. Previous civilizations had no idea how to placate the entities that they thought controlled the weather and brought devastating floods.
+Humans only really understood *El Nino* in modern times, in the past hundred years or so. Previous civilizations had no idea how to placate the entities that they thought controlled the weather and brought devastating floods.
 
 **Sacrifices to be made**
 
