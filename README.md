@@ -13,6 +13,7 @@ This mirror exists so the corpus is preserved in plain Markdown and reliably dis
 
 ## Posts
 
+- **2026-12-24** — [18th December 2026](posts/2026-12-24-18th-december-2026.md)
 - **2026-12-16** — [F1 Cars in the Haze](posts/2026-12-16-f1-cars-in-the-haze.md)
 - **2026-12-04** — [Economic Bee Hoon](posts/2026-12-04-economic-bee-hoon.md)
 - **2026-11-13** — [Remember when GPUs were for video games?](posts/2026-11-13-remember-when-gpus-were-for-video-games.md)
@@ -110,7 +111,7 @@ Country estimates for newly counted views are private aggregate totals. Use `pyt
 
 ## Independent discussions
 
-Each individual essay page has a live Isso discussion beneath its text; the long homepage links to it. Discussion IDs are `/github-mirror/SLUG/`, independent of both WordPress and `/pilot/`. All 44 current essays are enabled. Names are optional, email/notifications are disabled, and no account or CAPTCHA is required. Comments are limited to 3–2,000 Unicode code points, names to 64, and request bodies to 32 KiB. Corrections belong in replies: editing is blocked in the interface, API gateway and database. The owner can remove content via SSH. Isso's author-deletion cookie can permit deletion for 15 minutes when the browser allows it.
+Each individual essay page has a live Isso discussion beneath its text; the long homepage links to it. Discussion IDs are `/github-mirror/SLUG/`, independent of both WordPress and `/pilot/`. All 45 current essays are enabled. Names are optional, email/notifications are disabled, and no account or CAPTCHA is required. Comments are limited to 3–2,000 Unicode code points, names to 64, and request bodies to 32 KiB. Corrections belong in replies: editing is blocked in the interface, API gateway and database. The owner can remove content via SSH. Isso's author-deletion cookie can permit deletion for 15 minutes when the browser allows it.
 
 The site loads the pinned server's Isso widget only on live HTTPS GitHub Pages. Offline copies do not fetch or submit comments. Twenty top-level comments and five replies per thread are initially loaded, with additional comments available through the widget. The view and like features remain separate from comment votes, which are hidden in the mirror interface.
 
