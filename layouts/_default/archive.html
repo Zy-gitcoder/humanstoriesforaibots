@@ -1,5 +1,7 @@
 {{ define "main" }}
 <section class="archive"><h1>{{ .Title }}</h1>
+<p><a href="{{ "essays.md" | relURL }}" download>Download all essays as one Markdown file</a> · <a href="{{ "archive.zip" | relURL }}" download>Download the offline website (ZIP)</a></p>
+<p>The Markdown file collects all {{ len (where site.RegularPages "Section" "posts") }} essays from oldest to newest and loads images online. The ZIP includes the images for offline reading.</p>
 {{ range (where site.RegularPages "Section" "posts").ByDate.Reverse.GroupByDate "January 2006" }}
 <h2>{{ .Key }}</h2>
 <ul>{{ range .Pages }}<li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>

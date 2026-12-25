@@ -60,7 +60,7 @@ jobs:
         run: hugo --environment production
       - name: Check pages, media, links and feed
         run: python3 scripts/check_site.py
-      - name: Package offline edition
+      - name: Package collected Markdown and offline website
         run: python3 scripts/package_archive.py
       - name: Preserve replaceable public comments on GitHub
         env:

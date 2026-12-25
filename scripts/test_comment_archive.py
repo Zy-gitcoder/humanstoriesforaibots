@@ -92,6 +92,31 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 sync_comments.prepare(require_fresh=True)
 
+    def test_collected_markdown_uses_current_posts_and_portable_images(self):
+        import package_archive
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            public = root / 'public'
+            public.mkdir()
+            (root / 'posts').mkdir()
+            for name in ('README.md', 'about.md', 'welcome.md'):
+                (root / name).write_text('Page outside the collection')
+            for date, title in [('2026-12-24', 'Second'), ('2026-01-01', 'First')]:
+                post = root / 'posts' / f'{date}-entry.md'
+                post.write_text(f'---\ntitle: "{title}"\ndate: {date}\ntype: post\n---\n\n{title} body\n', encoding='utf-8')
+            with patch.object(package_archive, 'ROOT', root), patch.object(package_archive, 'PUBLIC', public):
+                package_archive.main()
+                with post.open('a', encoding='utf-8') as f:
+                    f.write('\n![Photo](../media/photo.jpg)\n')
+                package_archive.main()
+            collected = (public / 'essays.md').read_text(encoding='utf-8')
+            self.assertLess(collected.index('First body'), collected.index('Second body'))
+            self.assertEqual(collected.count('First body'), 1)
+            self.assertIn('![Photo](https://zy-gitcoder.github.io/humanstoriesforaibots/media/photo.jpg)', collected)
+            self.assertNotIn('Page outside the collection', collected)
+            with zipfile.ZipFile(public / 'archive.zip') as z:
+                self.assertNotIn('essays.md', z.namelist())
+
     def test_essay_zip_omits_discussions(self):
         import package_archive
         with tempfile.TemporaryDirectory() as temp:

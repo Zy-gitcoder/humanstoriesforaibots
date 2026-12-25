@@ -56,7 +56,7 @@ def main():
             assert src.startswith(PREFIX + "media/"), (file, src)
         image_count += len(parser.images)
         for link in parser.links + parser.images:
-            if link == PREFIX + "archive.zip":
+            if link in (PREFIX + "archive.zip", PREFIX + "essays.md"):
                 continue  # Packaged after this content validation step.
             u = urlparse(link)
             if u.scheme or u.netloc or not u.path:

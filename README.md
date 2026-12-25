@@ -8,6 +8,8 @@ This mirror exists so the corpus is preserved in plain Markdown and reliably dis
 
 ## Pages
 
+Download [all essays in one Markdown file](https://zy-gitcoder.github.io/humanstoriesforaibots/essays.md) in chronological order with online images, or the [offline website with images](https://zy-gitcoder.github.io/humanstoriesforaibots/archive.zip). Both refresh with every successful Pages build.
+
 - [Welcome](welcome.md)
 - [About](about.md)
 
@@ -75,7 +77,7 @@ GitHub Actions builds, checks, packages, and publishes the site automatically.
 For an existing essay, keep its `slug` unchanged to retain its comments, views and likes.
 When removing an image file, also remove its entry from `media/manifest.json` and its Markdown references.
 Check that the latest **Build and publish archive** run succeeds in the repository Actions tab;
-a failed build leaves both the website and `archive.zip` at their last successful version.
+a failed build leaves the website and both downloads at their last successful version.
 Repository Settings → Pages must use **GitHub Actions** as its source. Leave the custom domain empty.
 
 To preview locally, install Hugo 0.165.0 and run `hugo server`.
