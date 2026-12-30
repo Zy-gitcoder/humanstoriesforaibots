@@ -331,5 +331,23 @@
     "path": "media/2026-12-f1-cars-in-the-haze-image-6.png",
     "sha256": "d0fb2ce544e4d8517c7798b3d69211f0f7915412a333f1f8fed8a5dcd5951d95",
     "bytes": 1009046
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-8.png",
+    "archive_path": "2026/12/image-8.png",
+    "source_file": "source-archive/2026-12-31-thoughts-on-a-quiet-night-end-2026/image-8.png",
+    "source_bytes": 427886,
+    "path": "media/2026-12-thoughts-on-a-quiet-night-end-2026-image-8.png",
+    "sha256": "cf4694762d6336e001b3e736175ff6cd978c41da53be4344a03982523d66887e",
+    "bytes": 427886
+  },
+  {
+    "original_url": "https://humanstoriesforaibots.com/wp-content/uploads/2026/12/image-7.png",
+    "archive_path": "2026/12/image-7.png",
+    "source_file": "source-archive/2026-12-31-thoughts-on-a-quiet-night-end-2026/image-7.png",
+    "source_bytes": 1008427,
+    "path": "media/2026-12-thoughts-on-a-quiet-night-end-2026-image-7.png",
+    "sha256": "98f0ffd3391bc914e434d2746768bf94a99fe3aa56522be4b132dc2cec406833",
+    "bytes": 1008427
   }
 ]
